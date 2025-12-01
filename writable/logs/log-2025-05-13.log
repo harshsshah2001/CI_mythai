@@ -1,0 +1,508 @@
+DEBUG - 2025-05-13 04:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:27:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:27:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:27:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:27:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:28:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:30:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 04:30:55 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 04:30:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:30:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:30:55\', \'2025-05-13 04:30:55\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:30:55\', \'2025-05-13 04:30:55\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:30:55 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:30:55\', \'2025-05-13 04:30:55\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:30:55\', \'2025-05-13 04:30:55\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:30:55\', \'2025-05-13 04:30:55\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 04:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 04:31:02 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 04:31:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:31:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:31:02\', \'2025-05-13 04:31:02\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:31:02\', \'2025-05-13 04:31:02\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:31:02 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:31:02\', \'2025-05-13 04:31:02\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:31:02\', \'2025-05-13 04:31:02\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:31:02\', \'2025-05-13 04:31:02\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `updated_at`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :updated_at:, :created_at:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 04:32:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 04:32:04 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 04:32:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :created_at:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:32:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:32:04\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:32:04\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :created_at:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 04:32:04 --> [Caused by] mysqli_sql_exception: Unknown column 'created_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:32:04\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:32:04\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (\'2\', \'Test\', \'\', 1, NULL, \'2025-05-13 04:32:04\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_packages` (`tour_id`, `package_name`, `label`, `is_default`, `day_number`, `created_at`) VALUES (:tour_id:, :package_name:, :label:, :is_default:, :day_number:, :created_at:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(651): App\Models\CommonModel->insert_data('tour_packages', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 04:32:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:32:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:32:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:32:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:36:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:40:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:50:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:56:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:56:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:56:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:58:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:58:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 04:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:10:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:10:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:10:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:10:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:10:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:11:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:17:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 05:17:09 --> mysqli_sql_exception: Unknown column 'tour_id' in 'where clause' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(64): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(640): App\Models\CommonModel->get_single('tour_package_pr...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 05:17:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tour_id' in 'where clause'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = :tour_id:', [...], false)
+ 2 APPPATH\Models\CommonModel.php(64): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Tours.php(640): App\Models\CommonModel->get_single('tour_package_prices', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:17:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tour_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = :tour_id:', [...], false)
+ 4 APPPATH\Models\CommonModel.php(64): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Tours.php(640): App\Models\CommonModel->get_single('tour_package_prices', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:17:09 --> [Caused by] mysqli_sql_exception: Unknown column 'tour_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tour_package_prices`
+WHERE `tour_id` = :tour_id:', [...], false)
+ 5 APPPATH\Models\CommonModel.php(64): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Tours.php(640): App\Models\CommonModel->get_single('tour_package_prices', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 05:20:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 05:20:53 --> mysqli_sql_exception: Unknown column 'updated' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(680): App\Models\CommonModel->insert_data('tour_package_pr...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 05:20:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :updated:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(680): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:20:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (3, \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:20:53\', \'2025-05-13 05:20:53\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (3, \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:20:53\', \'2025-05-13 05:20:53\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :updated:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(680): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:20:53 --> [Caused by] mysqli_sql_exception: Unknown column 'updated' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (3, \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:20:53\', \'2025-05-13 05:20:53\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (3, \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:20:53\', \'2025-05-13 05:20:53\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (3, \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:20:53\', \'2025-05-13 05:20:53\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `updated`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :updated:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(680): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 05:21:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 05:21:12 --> mysqli_sql_exception: Unknown column 'updated' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `tour_pa...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tour_pa...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tour_pa...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `tour_pa...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(39): CodeIgniter\Database\BaseBuilder->update(Array, Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(648): App\Models\CommonModel->update_data('tour_packages', Array, Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 05:21:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `tour_packages` SET `is_default` = :is_default:, `updated` = :updated:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\CommonModel.php(39): CodeIgniter\Database\BaseBuilder->update([...], [...])
+ 3 APPPATH\Controllers\Tours.php(648): App\Models\CommonModel->update_data('tour_packages', [...], [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tour_packages` SET `is_default` = 1, `updated` = \'2025-05-13 05:21:12\'
+WHERE `id` = \'3\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tour_packages` SET `is_default` = 1, `updated` = \'2025-05-13 05:21:12\'
+WHERE `id` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `tour_packages` SET `is_default` = :is_default:, `updated` = :updated:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\CommonModel.php(39): CodeIgniter\Database\BaseBuilder->update([...], [...])
+ 5 APPPATH\Controllers\Tours.php(648): App\Models\CommonModel->update_data('tour_packages', [...], [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:12 --> [Caused by] mysqli_sql_exception: Unknown column 'updated' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `tour_packages` SET `is_default` = 1, `updated` = \'2025-05-13 05:21:12\'
+WHERE `id` = \'3\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tour_packages` SET `is_default` = 1, `updated` = \'2025-05-13 05:21:12\'
+WHERE `id` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tour_packages` SET `is_default` = 1, `updated` = \'2025-05-13 05:21:12\'
+WHERE `id` = \'3\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `tour_packages` SET `is_default` = :is_default:, `updated` = :updated:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\CommonModel.php(39): CodeIgniter\Database\BaseBuilder->update([...], [...])
+ 6 APPPATH\Controllers\Tours.php(648): App\Models\CommonModel->update_data('tour_packages', [...], [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 05:21:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 05:21:23 --> mysqli_sql_exception: Unknown column 'created' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(678): App\Models\CommonModel->insert_data('tour_package_pr...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 05:21:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(678): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:23\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:23\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(678): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:23 --> [Caused by] mysqli_sql_exception: Unknown column 'created' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:23\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:23\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:23\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(678): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 05:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-13 05:21:35 --> mysqli_sql_exception: Unknown column 'created' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(677): App\Models\CommonModel->insert_data('tour_package_pr...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-13 05:21:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created' in 'field list'
+[Method: POST, Route: tours/save_prices]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(677): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'created' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:35\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:35\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(677): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-13 05:21:35 --> [Caused by] mysqli_sql_exception: Unknown column 'created' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:35\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:35\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (\'3\', \'55\', \'700\', \'1\', \'2\', 0, \'2025-05-13 05:21:35\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_package_prices` (`package_id`, `selling_price`, `crossed_price`, `min_pax`, `max_pax`, `group_discount`, `created`) VALUES (:package_id:, :selling_price:, :crossed_price:, :min_pax:, :max_pax:, :group_discount:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(677): App\Models\CommonModel->insert_data('tour_package_prices', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_prices()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-13 05:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-13 05:21:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

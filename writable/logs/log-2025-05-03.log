@@ -1,0 +1,254 @@
+DEBUG - 2025-05-03 02:17:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:17:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:17:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:17:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:18:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:18:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:18:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:19:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:19:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:20:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-03 02:20:56 --> mysqli_sql_exception: Unknown column 'section_title' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itinerarie...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-03 02:20:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'section_title' in 'field list'
+[Method: POST, Route: tours/save_itinerary_single_day]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:20:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'section_title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:20:56\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:20:56\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:20:56 --> [Caused by] mysqli_sql_exception: Unknown column 'section_title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:20:56\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:20:56\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:20:56\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:21:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-03 02:21:04 --> mysqli_sql_exception: Unknown column 'section_title' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itinerarie...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-03 02:21:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'section_title' in 'field list'
+[Method: POST, Route: tours/save_itinerary_single_day]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:21:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'section_title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:21:04\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:21:04\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:21:04 --> [Caused by] mysqli_sql_exception: Unknown column 'section_title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:21:04\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:21:04\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:21:04\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `section_title`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :section_title:, :title:, :description:, :time:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-05-03 02:22:48 --> mysqli_sql_exception: Unknown column 'time' in 'field list' in D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAMPP\htdocs\my_thai_trips\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\XAMPP\htdocs\my_thai_trips\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\XAMPP\htdocs\my_thai_trips\app\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAMPP\htdocs\my_thai_trips\app\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itinerarie...', Array)
+#6 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+#7 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+#8 D:\XAMPP\htdocs\my_thai_trips\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAMPP\htdocs\my_thai_trips\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAMPP\htdocs\my_thai_trips\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-05-03 02:22:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'time' in 'field list'
+[Method: POST, Route: tours/save_itinerary_single_day]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :title:, :description:, :time:, :created:)', [...], false)
+ 2 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:22:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'time' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:22:48\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:22:48\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :title:, :description:, :time:, :created:)', [...], false)
+ 4 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-05-03 02:22:48 --> [Caused by] mysqli_sql_exception: Unknown column 'time' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:22:48\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:22:48\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (\'2\', \'Itinerary 1\', \'Test Test Test\', \'10\', \'2025-05-03 02:22:48\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_itineraries` (`tour_id`, `title`, `description`, `time`, `created`) VALUES (:tour_id:, :title:, :description:, :time:, :created:)', [...], false)
+ 5 APPPATH\Models\CommonModel.php(32): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Tours.php(125): App\Models\CommonModel->insert_data('tour_itineraries', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:26:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-03 02:26:49 --> ErrorException: Undefined array key 10
+[Method: POST, Route: tours/save_itinerary_single_day]
+in APPPATH\Controllers\Tours.php on line 129.
+ 1 APPPATH\Controllers\Tours.php(129): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 10', 'D:\\XAMPP\\htdocs\\my_thai_trips\\app\\Controllers\\Tours.php', 129)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-03 02:31:02 --> ErrorException: Undefined variable $index
+[Method: POST, Route: tours/save_itinerary_single_day]
+in APPPATH\Controllers\Tours.php on line 129.
+ 1 APPPATH\Controllers\Tours.php(129): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $index', 'D:\\XAMPP\\htdocs\\my_thai_trips\\app\\Controllers\\Tours.php', 129)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:31:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-03 02:31:52 --> TypeError: Illegal offset type
+[Method: POST, Route: tours/save_itinerary_single_day]
+in APPPATH\Controllers\Tours.php on line 129.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tours->save_itinerary_single_day()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tours))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-05-03 02:32:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:32:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:32:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:32:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:39:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:41:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:41:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:41:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:44:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:46:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:47:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:47:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:47:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:48:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:48:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-05-03 02:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
